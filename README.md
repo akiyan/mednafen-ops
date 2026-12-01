@@ -1,6 +1,6 @@
 # Mednafen の Saturn 開発運用
 
-Mednafen フォークの Linux 向けビルドと、フレーム指定の入力再生・録画、マスター SH-2 の GDB 操作を管理する公開リポジトリです。本体の既定ブランチ `akiyan` は、公式ソースを取り込んだ `main` の上に独自差分を1コミット載せます。 [本体フォーク](https://github.com/akiyan/mednafen/tree/akiyan)
+Mednafen フォークの Linux 向けビルドと、フレーム指定の入力再生・録画、マスター SH-2 の GDB 操作を管理する公開リポジトリです。本体の既定ブランチ `akiyan` には、採用した上流リビジョンの上に独自差分を1コミット載せます。 [本体フォーク](https://github.com/akiyan/mednafen/tree/akiyan)
 
 - [フォークの変更点](mednafen_akiyan_fork.md)
 - [上流への追従とパッチの更新](docs/upstream-sync.md)

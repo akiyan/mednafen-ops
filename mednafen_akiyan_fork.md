@@ -1,6 +1,6 @@
 # Mednafen akiyan フォークの変更点
 
-公式配布の Mednafen 1.32.1 を `upstream/1.32.1` として取り込み、Saturn の開発・検証向けの差分を `akiyan` に1コミット載せています。 [公式リリース](https://mednafen.github.io/releases/)・[上流との差分](https://github.com/akiyan/mednafen/compare/main...akiyan)
+公式配布の Mednafen 1.32.1 を `upstream/1.32.1` として取り込み、Saturn の開発・検証向けの差分を `akiyan` に1コミット載せています。 [公式リリース](https://mednafen.github.io/releases/)・[採用した上流との差分](https://github.com/akiyan/mednafen/compare/6eeebeed8896fa9b153840888a377bd469113577...akiyan)
 
 ## フレーム指定の再生と録画
 
